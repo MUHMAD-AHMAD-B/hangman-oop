@@ -1,0 +1,2855 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<sim-project version="13.40" multi-file="no" uid="simped048d1fda7e472aa55bdeaf3d15b0d2">
+  <meta>
+    <name>HangmanUML</name>
+    <authors> MUHAMMAD AHMAD</authors>
+    <description>I HAVE USED ALL PILLERES OF OOP AND CRETED MY PROJECT</description>
+  </meta>
+  <counters documents="1" models="4">
+    <entity-names />
+    <entity-ids>
+      <counter>
+        <item-type type-id="group" type="Group" />
+        <value>62</value>
+      </counter>
+      <counter>
+        <item-type type-id="package" type="Package" />
+        <value>2</value>
+      </counter>
+    </entity-ids>
+    <diagrams>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlClassDiagram</type>
+        <value>2</value>
+      </counter>
+      <counter>
+        <type>SoftwareIdeasModeler.Core.Diagrams.UmlDiagrams.UmlPackageDiagram</type>
+        <value>1</value>
+      </counter>
+    </diagrams>
+    <fields />
+  </counters>
+  <alias-groups />
+  <management uid="md-76266802c9174587ab0187a8e8251e55" name="" task-id-sequence="0">
+    <persons>
+      <person id="">
+        <first-name />
+        <last-name />
+        <role />
+        <e-mail />
+        <phone-number />
+        <description />
+        <color>#00000000</color>
+      </person>
+    </persons>
+    <teams />
+    <sprints />
+    <projects />
+    <modules />
+    <tasks />
+    <to-dos />
+  </management>
+  <glossary id="glsr-cfe04d884fc24be290f4b568e6a6f481" />
+  <types default="UML">
+    <type-sets>
+      <type-set file="UmlTypes.xml" />
+      <type-set file="UmlTypes.xml" />
+      <type-set file="UmlTypes.xml" />
+    </type-sets>
+    <custom-types>
+      <type id="Cpp.string" tid="" name="Cpp.string" description="" />
+      <type id="Cpp.int" tid="" name="Cpp.int" description="" />
+    </custom-types>
+  </types>
+  <items />
+  <models>
+    <model id="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" name="Model3" namespace="" order-index="1">
+      <meta>
+        <authors>
+          <author> </author>
+        </authors>
+        <description />
+        <creation-date>06/25/2022 02:23:03</creation-date>
+        <change-date>01/01/0001 00:00:00</change-date>
+        <revision-count>0</revision-count>
+        <version />
+      </meta>
+      <abstract-items>
+        <item id="9df419cdc8f3441bb12b5436a921aa93" cid="PKG001" type="package" name="" style-class="" creator="" creation-date="06/25/2022 02:23:21">
+          <tagged-values>
+            <tagged-value id="tvd056a31411ef4cec975a27b173f167d8" name="namespace" type="text" multiple="false" hidden="false" value="" />
+            <tagged-value id="tv7080eccccc094e349ee94cc8a752179d" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="" />
+          </tagged-values>
+        </item>
+      </abstract-items>
+      <sub-models>
+        <model id="p9dcc90a3dd9e471c82d1606cb07815cd_222782541" name="" namespace="" order-index="2">
+          <meta>
+            <authors>
+              <author> </author>
+            </authors>
+            <description />
+            <creation-date>06/25/2022 02:23:21</creation-date>
+            <change-date>01/01/0001 00:00:00</change-date>
+            <revision-count>0</revision-count>
+            <version />
+          </meta>
+          <tagged-values>
+            <tagged-value id="tv639377b964e5499c8974b6c9a13a2e9e" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="" />
+          </tagged-values>
+          <abstract-items>
+            <item id="d9b5f9c7c52e4d38a2fa5c8e4f632c5b" cid="C006" type="class" name="instruments" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" visibility="public">
+              <tagged-values>
+                <tagged-value id="tv6c928a2a0f56430896f1af6acedacc44" name="namespace" type="text" multiple="false" hidden="false" value="" />
+                <tagged-value id="tvac8a7cde4d3f4c60bf637551ef6afeab" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="instruments" />
+                <tagged-value id="tv7c83d7e1a8474a4cbc0065dad4c4bc9b" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tve6e167bcfbfc46acbcb07b2ca670d7d1" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tvb6a5a45976ec47c39be28fed58607fc9" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tvc7f23d50fe1043bca670a835d453e376" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="4660" />
+                <tagged-value id="tv21790878260d4677892d1eaa56d1b293" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="702" />
+                <tagged-value id="tv14c55d46ffd04438a9ff663b0d4cfe3d" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv4aec8e71b6394cc7892e21ef04718f74" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <owned-items>
+                <owned-item ref="e34849239d6c4391bd48624bdcd8d00a" />
+              </owned-items>
+              <style class="Flat Light Yellow" />
+              <attributes>
+                <attribute id="a0bba6676364e4e2aaf248096ef976d9c856" cid="PROP005" name="names" creation-date="06/25/2022 02:23:21" property-ref="e34849239d6c4391bd48624bdcd8d00a" />
+              </attributes>
+              <operations>
+                <operation id="o91c3bcd6022e4022aef05e0e9830d462856" cid="OP016" name="selectrandom" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv82f60a1b95d344239f3d81953292750c" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="selectrandom" />
+                    <tagged-value id="tv2e9029b9f7d64e96a899d098999fcc4f" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tvf037bfe73c2d425c87bda5d8792a520d" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv2a438d88238f415382d8613cc6053c76" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="4965" />
+                    <tagged-value id="tv0cc3969cf76b4c87bcfd7a52e1371593" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="217" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="a0bf1dbfc0284169b16bf2a0ea99be5e">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>selection of random instrument
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>cout 
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        srand(time(0));
+        randomWord = rand() % noofWords;
+                                                   
+                                                              
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o3e080811c941407bb4c30d500a1d95e2856" cid="OP017" name="getWord" creation-date="06/25/2022 02:23:21" type="Cpp.string" type-id="Cpp.string" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv8530397d9cdb4119944691957e9dc40b" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="getWord" />
+                    <tagged-value id="tv27957fa396a04eb5b6aa4f97cf7711c1" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv8ac41d138c2e4a77adc6a9356168c27c" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvea8ba01e40594f9da69ebe693c25fa17" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="5188" />
+                    <tagged-value id="tv8e8bcffd29b548baa7b801f33ce6eb82" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="121" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="5dd278a1288e42f6a38c5400084b8b44">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>geting random word
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>cout 
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+                                  
+        return names[randomWord];
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="oafb03e2ef3f940e1a3de5834aaebce71856" cid="OP018" name="instruments" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <stereotypes>
+                    <stereotype>create</stereotype>
+                  </stereotypes>
+                  <tagged-values>
+                    <tagged-value id="tv0a54c29b6b11426987df78c0cb34e5f1" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="instruments" />
+                    <tagged-value id="tv37361fdd227d4788a04b2c5f8d4554fc" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tvf89951b224ff4960b299f0963d11669b" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv241a9e27aea44fc3918628d72a1f783f" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="5315" />
+                    <tagged-value id="tvb6899302bd8e49769186b2965ce991d4" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="41" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="59976acd51404850b9411ba1d76e0b8a">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>destuctor
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                </operation>
+              </operations>
+            </item>
+            <item id="b010bf179f384627b7318e9dd9e64359" cid="PROP016" type="property" name="w" style-class="" owner="578b9135f93944f29616bed31620f56a" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tv59dc5d96cceb4884a277cf0b1f5b63f1" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="w" />
+                <tagged-value id="tv4856407e7c464639a03ff297c4f6a1b4" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv4f61b4ddb7cd42d88ed624d532488895" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv5ee543abdfda4793b0c28607b24436ce" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv3927d72f334240dbaa27c53bf0f90b0a" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="7855" />
+                <tagged-value id="tv024dd2b022464874b8f36a7676a879eb" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="9" />
+                <tagged-value id="tv8ef86b8030c14990bf7834ee8c53b6fa" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv437feb9f584c4bdab41b74730fccf688" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="5da24aca4a27465d944920567899b267">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t>stats of user
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="Words *" type-id="Words *" />
+              <property />
+            </item>
+            <item id="8c56a6e44ef244c89ceb8b1ad423e8ba" cid="GNR003" type="generalization" name="" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" from="d9b5f9c7c52e4d38a2fa5c8e4f632c5b" to="1c653dcf0231472a814a65cb9a4579ca" visibility="public">
+              <tagged-values>
+                <tagged-value id="tv8ab437437cd04295a734c3559af6134d" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="" />
+              </tagged-values>
+              <style class="Flat Light Yellow" />
+            </item>
+            <item id="dedf2b96d01049aeb46112ad517a480c" cid="PROP008" type="property" name="loses" style-class="" owner="faf48dc3d82448879771ff298ad30a01" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tv546dcda403214106896ae70b9d4e8e0b" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="loses" />
+                <tagged-value id="tv8e8f0d10960a490cb6cf1c1215ef67e2" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv3b0c22a7ef764ade88a1cd97f9a5b04e" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tve781e986e7714078816998804f716feb" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tvb628edb79182485088832dcf4e2ed63d" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="5512" />
+                <tagged-value id="tv4ed127d6ab8d4763ae094c8a7c14eaee" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="10" />
+                <tagged-value id="tv0e85456404884e4cb164058327cbf370" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv66881d4ca5674860907a69023f00c4d6" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="4d79c3c9c14141fb8ab19235af6823f2">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t>no of rounds he played
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="int" type-id="Cpp.int" />
+              <property />
+            </item>
+            <item id="8564b852b0c34eabb51ebd9eef67668d" cid="PROP002" type="property" name="randomWord" style-class="" owner="1c653dcf0231472a814a65cb9a4579ca" creation-date="06/25/2022 02:23:21" visibility="protected">
+              <tagged-values>
+                <tagged-value id="tvaea9d63e9b114b3d95715e9e87694e42" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="randomWord" />
+                <tagged-value id="tv7deb90d0619e412383aab595f42deb93" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv18af5f843ffc447986c31f68597ba0fa" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tvac2a4866511b4a4596695d74d15d4fc4" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tvff438f2d66b545b79463f58ff142e5cb" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="2581" />
+                <tagged-value id="tvc141605abce346efa9e40827c8d11cb8" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="15" />
+                <tagged-value id="tv2e3c1a20229742af828a2b04e48c05b4" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv02972b5d99b8409cb3781a76ddd99278" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="86e3841089a845b685a0c08fb8f34e58">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t> to store index of random words
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="Cpp.int" type-id="Cpp.int" />
+              <property />
+            </item>
+            <item id="2123f7b0cfb449d9add2ea59103e8d78" cid="PROP012" type="property" name="guess" style-class="" owner="578b9135f93944f29616bed31620f56a" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tv0fe3a2f1619c4666af0cf334d63c16bb" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="guess" />
+                <tagged-value id="tv1c9a583e38564c42a8c2996b644bf904" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tvb908e733d9e7420694300611d6a5be7f" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv5fb8d85c67d94d8a811b12053c13faca" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tve5435506cb6744cc9f19ab6ea1fe55e9" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="7689" />
+                <tagged-value id="tv5db9e8509342483f9a6b57185a4b5882" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="13" />
+                <tagged-value id="tvf0ba0d00788049c4b53cd1b356f0637e" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv4d3bf89dbdf340bbbe6c7daebfe242b9" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="3530504ae780446aa4e6feaef5b67683">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t> no of tries that user use
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="string" type-id="Cpp.string" />
+              <property />
+            </item>
+            <item id="1c653dcf0231472a814a65cb9a4579ca" cid="C003" type="class" name="Words" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" visibility="public">
+              <tagged-values>
+                <tagged-value id="tv44d23f04289f4569b88e340cd27e35b8" name="namespace" type="text" multiple="false" hidden="false" value="" />
+                <tagged-value id="tvd650a8269a864a3486db4f398ffab2ac" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="Words" />
+                <tagged-value id="tv2c1aab91dcd64394915eb95e2ffc4afa" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv2f69d2cace3846be803c4fe7f3672e4f" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv8a0736a0356c4601ad17580cf9fd67c0" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv5b6364920b1c4f32beffd2960d402246" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="2496" />
+                <tagged-value id="tvb89e649137374677ac77a2828416313d" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="433" />
+                <tagged-value id="tv4bdb35ac93cc4c68ad43ae017056d1a6" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv41d617355e1a42389c3c14d62179d196" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <owned-items>
+                <owned-item ref="9d99aa1a2ac646b8a60e5be875677a3d" />
+                <owned-item ref="8564b852b0c34eabb51ebd9eef67668d" />
+              </owned-items>
+              <style class="Flat Light Yellow" />
+              <attributes>
+                <attribute id="a135b418591da44f789ce2d55b21dcdd8856" cid="PROP001" name="noofWords" creation-date="06/25/2022 02:23:21" property-ref="9d99aa1a2ac646b8a60e5be875677a3d" />
+                <attribute id="a6911f55dc35846e89008dc9498edc45e856" cid="PROP002" name="randomWord" creation-date="06/25/2022 02:23:21" property-ref="8564b852b0c34eabb51ebd9eef67668d" />
+              </attributes>
+              <operations>
+                <operation id="o78816c157fdd452aa09ebb87a02fc49c856" cid="OP004" name="Words" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <stereotypes>
+                    <stereotype>create</stereotype>
+                  </stereotypes>
+                  <tagged-values>
+                    <tagged-value id="tvce724f6f81e64b568570c5de4448872c" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="Words" />
+                    <tagged-value id="tvea496c07ac0e41ee817d74be3f7e8686" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv84442014041e4f21a7f25c6ec8cb5ee8" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvf99625d875a74a69bd51e15bc8eb7105" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="2633" />
+                    <tagged-value id="tveabecead1033438b8e1c213e5a914c98" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="45" />
+                  </tagged-values>
+                </operation>
+                <operation id="o12dd5ab629264c6bbce64f8c4e680066856" cid="OP005" name="selectrandom" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public" abstract="true" virtual="true">
+                  <tagged-values>
+                    <tagged-value id="tv5869b9f9fa794cde81f1fad6d952506d" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="selectrandom" />
+                    <tagged-value id="tv347fb599890c4b999be9cfae8324c2c2" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tva94d91760de84c9fb5be7c46b653e2b8" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv23e24e3edf974e54b924de315de7cb94" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="2858" />
+                    <tagged-value id="tvda5c131e883b4cb2a61434983e74d3d6" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="32" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="3d3e06e9f49f467eb0e7a3c1de74984e">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>virtual functions to select a random word
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> pure virtual function
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>abstract class
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>to pick from chossen class n call pointer ke content ke hisab say
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                </operation>
+                <operation id="o0d041d4ede4b410d9ad76bbd5355a15d856" cid="OP006" name="getWord" creation-date="06/25/2022 02:23:21" type="Cpp.string" type-id="Cpp.string" visibility="public" abstract="true" virtual="true">
+                  <tagged-values>
+                    <tagged-value id="tvc132b6d131e34444bae4bb2367184c5d" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="getWord" />
+                    <tagged-value id="tv70e4813cbb27408fb20ed5100c13e068" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv03bbdc8554984d638955d6f596e08e98" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvdcff38204e7240c899c10be3b4868dbb" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="2896" />
+                    <tagged-value id="tve63f839d5fd749988efd22747fbd9606" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="29" />
+                  </tagged-values>
+                </operation>
+              </operations>
+            </item>
+            <item id="90fc87e2aebc4a5b86b5ce2f11a4a23b" cid="PROP004" type="property" name="names" style-class="" owner="6c67b6b198cf4e0ab4b9217500121aca" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tv6340b4f01f5a4d818154b114b8fd7b03" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="names" />
+                <tagged-value id="tvcb364ca91dfe463c8a381a9b1d5b63eb" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv0c2d4fcbaf7e4803a92d554db5eba9aa" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv88f1888059e1470aafdaa77fa363b797" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv0f05c9638cce4f888824b031e645901a" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="3893" />
+                <tagged-value id="tv681b11451efb401bb7b0125372de3db9" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="16" />
+                <tagged-value id="tv1b92597a679c43a4aa46902e7a7171c5" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv1934dd9a0e834744b3925c191c069ea7" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <feature />
+              <structural-feature type="char *" type-id="char *" />
+              <property />
+            </item>
+            <item id="6ad27d17ec2c44ffb15e4f3f11a00a25" cid="PROP011" type="property" name="displaycounter" style-class="" owner="578b9135f93944f29616bed31620f56a" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tvd360a49b0fec4e81917e9ef1d8ce1c5b" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="displaycounter" />
+                <tagged-value id="tv00943194bf134130a5af8f0de8071c95" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv2b02f182bc824fafacbe64229e407590" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv0c4fd546a8d94a0eb91533863834d6a7" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv955ff90cfc5a48979b87664f07b9e5c4" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="7636" />
+                <tagged-value id="tv0cdffa38202445cc912bf2631b373017" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="19" />
+                <tagged-value id="tv141b7631405243e0b28b2ba7d324b363" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv1538cf0405c4474681a8495110ce10bf" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="5e9c1d7ab42d41778966c5a9b786a2ed">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t> tries user will get
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="int" type-id="Cpp.int" />
+              <property />
+            </item>
+            <item id="874ab6962f264df69966bd3bb905a8f9" cid="C001" type="class" name="Main" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21">
+              <stereotypes>
+                <stereotype name="main" />
+              </stereotypes>
+              <stereotype-instances>
+                <stereotype id="874ab6962f264df69966bd3bb905a8f9_main_c" type="main" ref="" />
+              </stereotype-instances>
+              <style class="Flat Light Yellow" />
+              <operations>
+                <operation id="o8ab8220655be44adb18db78509d391fb856" cid="OP001" name="NameFileCreator" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="undefined">
+                  <parameters>
+                    <parameter id="pbb81bd9ae1e9402b988e385c32a3fad5" name="unamen" type="Cpp.string" type-id="Cpp.string" />
+                    <parameter id="pde41bb33389344b3a7410e3032fc7a53" name="rounds" type="Cpp.int" type-id="Cpp.int" />
+                    <parameter id="p64947158228042ad89471de0acf9f67e" name="losses" type="Cpp.int" type-id="Cpp.int" />
+                    <parameter id="p29040529d11a4a18acae3a97216e69a9" name="wins" type="Cpp.int" type-id="Cpp.int" />
+                  </parameters>
+                  <tagged-values>
+                    <tagged-value id="tv7707fac5f42c451eb3cb48af1eedb477" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="NameFileCreator" />
+                    <tagged-value id="tvb19e99ce5b864f089564e16c0dd0b92c" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv1c1b7af7316a45f0bcb054fcd143dd98" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv0d84189d0b3443bdbe3432e61073f06e" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="222" />
+                    <tagged-value id="tva7fca504212e474f94edb080931f3c65" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="412" />
+                  </tagged-values>
+                  <source-codes>
+                    <source-code language="Cpp">
+                           
+    fstream MyNameFile;
+    if(!MyNameFile)
+    {
+        ofstream MyNameFile("MyName.txt");              
+    }
+                         
+    MyNameFile.open("MyName.txt",ios::app);
+    MyNameFile&lt;&lt;unamen&lt;&lt;" ...WINS: "&lt;&lt;wins&lt;&lt;" ...LOSES: "&lt;&lt;losses&lt;&lt;" ...ROUNDS: "&lt;&lt;rounds&lt;&lt;"\n";
+
+
+</source-code>
+                  </source-codes>
+                </operation>
+                <operation id="of591ed8f186d46f3a7b1615e52aa8233856" cid="OP002" name="Displayer" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="undefined">
+                  <tagged-values>
+                    <tagged-value id="tv2213eb1ca3a947dcb978807c0058099e" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="Displayer" />
+                    <tagged-value id="tv8b5db6f508044021958f7f06ba340cb7" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv6b49bb1f86c044179dace5780f7ab359" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvb7c83e1394214e3a9238d225215f95bd" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="684" />
+                    <tagged-value id="tvee44b0be8aac4d3b98c9b4e02a7af5b6" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="560" />
+                  </tagged-values>
+                  <source-codes>
+                    <source-code language="Cpp">
+    string reader;
+    int counter=0;
+    fstream MyNameFile;
+    if(!MyNameFile)
+        cout&lt;&lt;"the file does not exsist"&lt;&lt;endl;
+    else
+    {
+        MyNameFile.open("MyName.txt",ios::in);                                                                   
+        while(MyNameFile&gt;&gt;reader)
+            {
+                cout&lt;&lt;reader&lt;&lt;" ";
+                counter++;
+                if (counter&gt;3)
+                {
+                    cout&lt;&lt;endl;
+                    counter=0;
+                }
+            }
+    }
+</source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o333f2f1f62a3495f81747d22600e95c5856" cid="OP025" name="SimpleHints" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <parameters>
+                    <parameter id="p0977406c49bb48b989497e80949648e3" name="word" type="string" type-id="Cpp.string" />
+                  </parameters>
+                  <tagged-values>
+                    <tagged-value id="tv569cf60bdb4e41e5baea1d86e698ccdb" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="SimpleHints" />
+                    <tagged-value id="tvcff34fcd558340eb82600fe68549ea68" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tvb77a6729627045b38e1b9472e5a0872d" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvc07742469ba241309358fa2ddf4656a0" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="6727" />
+                    <tagged-value id="tv14acb59844014dd98687a62ecceba5a3" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="800" />
+                  </tagged-values>
+                  <source-codes>
+                    <source-code language="Cpp">
+    if(word=="TonyStark")
+        cout&lt;&lt;"I LOVE YOU 3000"&lt;&lt;endl;
+    if(word=="Aladin")
+        cout&lt;&lt;"PRINCESS JASMINE"&lt;&lt;endl;
+    if(word=="Leonardo")
+        cout&lt;&lt;"TITANIC"&lt;&lt;endl;
+    if(word=="Jinnah")
+        cout&lt;&lt;"MR QUAID"&lt;&lt;endl;
+    if(word=="Pakistan")
+        cout&lt;&lt;"OUR homeland"&lt;&lt;endl;
+    if(word=="SaudiaArabia")
+        cout&lt;&lt;"Sacred land for muslims"&lt;&lt;endl;
+    if(word=="Russia")
+        cout&lt;&lt;"Putin"&lt;&lt;endl;
+    if(word=="Japan")
+        cout&lt;&lt;"heroshima Nuclear"&lt;&lt;endl;
+    if(word=="Drum")
+        cout&lt;&lt;"dum dum dum"&lt;&lt;endl;
+    if(word=="Violin")
+        cout&lt;&lt;"SRK instrument in mohbatien"&lt;&lt;endl;
+    if(word=="Guitar")
+        cout&lt;&lt;"strings"&lt;&lt;endl;
+    if(word=="Piano")
+        cout&lt;&lt;"black and white keys"&lt;&lt;endl;
+</source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o1a2958d09d7e434cab598984745b2abe856" cid="OP036" name="main" creation-date="06/25/2022 02:23:21" type="int" type-id="Cpp.int" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv35cd3b6af39a4351b704a8f8e74c0066" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="main" />
+                    <tagged-value id="tv5adfa91b02dc44d88e5fff8c3512a50f" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tvf10f324063fc4e7a9451ac37bd97d986" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv78b41fd8b32846d9aac8daeae8e9a826" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="15675" />
+                    <tagged-value id="tv424d17e728dc45d98979a998c3e7fe3e" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="1675" />
+                  </tagged-values>
+                  <source-codes>
+                    <source-code language="Cpp">
+                                
+    HangManGame h;
+    string uname;
+    int choice = 1;
+    cout &lt;&lt; "*WELCOME TO HANGMAN GAME ***" &lt;&lt; endl;
+    cout &lt;&lt; "Please enter your name :";
+    cin &gt;&gt; uname;
+    h.setusername(uname);                      
+
+    while (choice!= 99)
+    {
+          
+    cout&lt;&lt;"-----MENU------"&lt;&lt;endl;
+    cout&lt;&lt;"Enter 1 to View Rules"&lt;&lt;endl;
+    cout&lt;&lt;"Enter 2 to Start Game"&lt;&lt;endl;
+    cout&lt;&lt;"Enter 3 to See User Stats"&lt;&lt;endl;
+    cout&lt;&lt;"Enter 99 to exit"&lt;&lt;endl;
+                                    
+
+
+                      
+     do
+    {
+        cout&lt;&lt;"enter your choice: ";
+        cin&gt;&gt;choice;
+
+                     
+        cin.clear();
+        cin.ignore(100000000,'\n');
+        if (!(int)choice)
+                         
+            cout&lt;&lt;"WRONGE OPTION YOU SELECTED ??"&lt;&lt;endl&lt;&lt;endl;
+    }
+    while(!(int )choice);
+
+                   
+    switch(choice){
+
+    case 1:
+        system("CLS");
+        h.showRules();
+        break;
+
+    case 2:
+        cout&lt;&lt; "Welcome "&lt;&lt; uname&lt;&lt;endl;
+
+        h.printSelectedWord();
+        h.startguess();
+        break;
+
+    case 3:
+        h.showuserstats();
+        break;
+
+    case 99:
+        cout&lt;&lt;endl;
+        cout&lt;&lt; "Good Bye! " &lt;&lt; uname &lt;&lt;" :D"&lt;&lt;endl;
+        cout&lt;&lt; "SEE YOU SOON!?"&lt;&lt;endl;
+        cout&lt;&lt;endl;
+        cout&lt;&lt;"players and their stats:"&lt;&lt;endl;
+        Displayer();           
+        exit(1);
+
+    default:
+        cout&lt;&lt;endl;
+        cout&lt;&lt;"PLEASE ENTER CORRECT OPTION??"&lt;&lt;endl&lt;&lt;endl;
+        cout&lt;&lt;"!!PRESS ANY KEY TO CONTINUE!!"&lt;&lt;endl&lt;&lt;endl;
+        getch();
+        system("CLS");
+    }
+}    </source-code>
+                  </source-codes>
+                </operation>
+              </operations>
+            </item>
+            <item id="bdda5c1aa76648c7aadc5a5ed0c8f989" cid="REL002" type="relationship" name="" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" from="578b9135f93944f29616bed31620f56a" to="faf48dc3d82448879771ff298ad30a01" visibility="package">
+              <tagged-values>
+                <tagged-value id="tvf094b73131964aa88229f9167a030d52" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="" />
+              </tagged-values>
+              <style class="Flat Light Yellow" />
+              <relation from="578b9135f93944f29616bed31620f56a" to="faf48dc3d82448879771ff298ad30a01" derived="false">
+                <start-role id="umlar-edbd846e-1dcf-40f6-974a-6f2b8336653f" name="" navigability="" association-type="composition" visibility="private" />
+                <end-role id="umlar-55a1ea2c-bf33-4b08-bbf0-d93f2a3317d9" name="" navigability="" association-type="association" visibility="private" />
+              </relation>
+            </item>
+            <item id="efd46478592940de921548e9eddff519" cid="PROP017" type="property" name="mode" style-class="" owner="578b9135f93944f29616bed31620f56a" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tv1e22bee75d1b432fa51c52e017d293f4" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="mode" />
+                <tagged-value id="tv3c6ba39f58f34541b73f405d979e8aa4" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tvbc6caf00577e414fbb4023810884d5b4" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tvcb52c5238e4242889903ca95dea767c6" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tvcf2908b8911f4ac590489bf272553af8" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="7898" />
+                <tagged-value id="tv6baff7567b3f403d9ddd5d7caed9a17e" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="10" />
+                <tagged-value id="tv619793bb8bae4e499e9da8628d20515d" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv3dd57c4da1254ae2893e29c373a79bf2" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="6b2e3170a7ff4480904dc3f72014dcd1">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t>pointer of base class word
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="char" type-id="Cpp.char" />
+              <property />
+            </item>
+            <item id="095582af3d714bd3ae029d3d25830bef" cid="PROP015" type="property" name="u" style-class="" owner="578b9135f93944f29616bed31620f56a" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tvb3b28fe07cd04301b5f927286af4aba3" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="u" />
+                <tagged-value id="tv48d7d6318f924738bd1a88d125880b20" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tvb0994f4d41d8480fa51ed0412fb03015" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tvf5d2e4356c364af88026aaaac372ba2d" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tve53aa3b6dcbd4f7380eb24a20a622810" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="7827" />
+                <tagged-value id="tvc406f90d70854f189dfa95ca3a4425ea" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="7" />
+                <tagged-value id="tvbf769b1b4f78472396be583ab06ba817" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv2d904756f2f8424894986e1db7821743" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="566d3ee263c049fcaf161ad991e19c20">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t>rules
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="User" type-id="Class:faf48dc3d82448879771ff298ad30a01" />
+              <property />
+            </item>
+            <item id="e07c8a890f194920a4daf154a07d408a" cid="C002" type="class" name="Rules" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" visibility="undefined">
+              <tagged-values>
+                <tagged-value id="tv028f1e7040c148199dc1237c7846df78" name="namespace" type="text" multiple="false" hidden="false" value="" />
+                <tagged-value id="tv798aab9611e24f5dbfbfa8265984061b" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="Rules" />
+                <tagged-value id="tvf62e9109504c4debbc56baadd669d799" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tvcc0facee96a140639e77d8d9295cc04c" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tvb36df5aa22ad45f2b55b4d6bfb72782d" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tvc22ff169b8e4494db7b0640220ca768b" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="1286" />
+                <tagged-value id="tv3b30fb56f828446791fea5acb2f4206c" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="1160" />
+                <tagged-value id="tvb6a34ebf69834950bcd53c7959baa1a6" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv3c1da0768a2d46799763ade30dc02714" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <style class="Flat Light Yellow" />
+              <operations>
+                <operation id="o84315efa3d6949bb868e7269913efb5c856" cid="OP003" name="show" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tvf3f0bf77110c458fb6d060bc83d2f2ca" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="show" />
+                    <tagged-value id="tvfb1cbae746cf4c9ebf2a58ba5ac7688e" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv770ac2006e524a089850664657872657" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvb7a5d5df2d8e4841902e1210efdc3c6a" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="1344" />
+                    <tagged-value id="tv98dcac9e4495434c90ac6ff162884f04" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="1096" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="352784a63fc54dc8b3a465d689c98c73">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>function to show rules
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>method
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>clearing screen
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+       cout&lt;&lt;"                          ***RULES***                  "&lt;&lt;endl;
+       cout&lt;&lt;"1:This is one player Game"&lt;&lt;endl;
+       cout&lt;&lt;"2:Guess the correct word to win the game"&lt;&lt;endl;
+       cout&lt;&lt;"3:There are 3 different modes and 3 different scope of things"&lt;&lt;endl;
+       cout&lt;&lt;"4:Each scope of things have 4 things in it and you have to guess anyone of them randomly"&lt;&lt;endl;
+       cout&lt;&lt;"5:First you have to Select your game mode ...."&lt;&lt;endl;
+       cout&lt;&lt;"6:!!Easy=8 attempts!!"&lt;&lt;endl&lt;&lt;"7:!!Medium=Random No of attempts by system!!"&lt;&lt;endl&lt;&lt;"8:!!Hard=Random No of attempts and random scopes used"&lt;&lt;endl;
+       cout&lt;&lt;"9:yYou can select scope of things you want to guess in EASY or MEDIUM mode"&lt;&lt;endl;
+       cout&lt;&lt;"10:After completing winning or losing you will return to MENU to PLAY AGIAN or check STATS"&lt;&lt;endl;
+       cout&lt;&lt;endl;
+       cout&lt;&lt;"                !!press any key for MENU now!!          "&lt;&lt;endl;
+       cout&lt;&lt;"                            ******                      "&lt;&lt;endl;
+       getch();
+                 
+system("CLS");
+   </source-code>
+                  </source-codes>
+                </operation>
+              </operations>
+            </item>
+            <item id="3cc1159fdf69461aa7a5f6fa2de06130" cid="PROP010" type="property" name="tries" style-class="" owner="578b9135f93944f29616bed31620f56a" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tv64592b136e6344a8a82976bde5f258e7" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="tries" />
+                <tagged-value id="tv01c8850e315249b7b1f9b72a9425ed3e" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv98932fbcb3ac47b281a82a23f151dca5" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv343e3c37afb0488ea4a7972c52dc2ee2" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv8af73f1fc8b049ca983eca7299358d14" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="7598" />
+                <tagged-value id="tv55a8bc1747f145038bd43c596a4a1431" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="10" />
+                <tagged-value id="tv56cdcd57c86f4938b2e6948827d67e5f" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv9372d757efcb4cb5bc49bee6518f321b" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <feature />
+              <structural-feature type="int" type-id="Cpp.int" />
+              <property />
+            </item>
+            <item id="df8f0b796ddb48d3aa988da4049593ca" cid="GNR002" type="generalization" name="" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" from="6c67b6b198cf4e0ab4b9217500121aca" to="1c653dcf0231472a814a65cb9a4579ca" visibility="public">
+              <tagged-values>
+                <tagged-value id="tv24ffb86872b945da963a99e56d789201" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="" />
+              </tagged-values>
+              <style class="Flat Light Yellow" />
+            </item>
+            <item id="e34849239d6c4391bd48624bdcd8d00a" cid="PROP005" type="property" name="names" style-class="" owner="d9b5f9c7c52e4d38a2fa5c8e4f632c5b" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tvb7f910c925da468c9776ffc05974845e" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="names" />
+                <tagged-value id="tv4f4e888dbe0649d38fd135fdc4867da3" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv11c0384a338946f5b46587e213de98e4" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv47941ff318654d89abc870c3c1872840" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tve30d5515e6c3452d8b7c8b9a61111357" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="4722" />
+                <tagged-value id="tv9e6995f7494f4f409823ac308aed8526" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="16" />
+                <tagged-value id="tvc68298159e0b4a6b9aca832ff41ecc1a" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv67977bb69de740e189439b4e60d4bb1c" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <feature />
+              <structural-feature type="char *" type-id="char *" />
+              <property />
+            </item>
+            <item id="6c67b6b198cf4e0ab4b9217500121aca" cid="C005" type="class" name="Country" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" visibility="public">
+              <tagged-values>
+                <tagged-value id="tvf814bc0740f54e92b2032c4e0dbac43d" name="namespace" type="text" multiple="false" hidden="false" value="" />
+                <tagged-value id="tvdddb3b027e8c490f8b33e0971be86b78" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="Country" />
+                <tagged-value id="tv0dc6ce119d33405a8631152a679fec75" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv62792d840bf744d9bf2a3cbea9763917" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv95e273f7d1614e3294f6b4dcc1b3644f" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv2fe6483ba47f4e02a72313b159ce220a" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="3834" />
+                <tagged-value id="tvf087434cb3274857a758ef3744652d26" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="811" />
+                <tagged-value id="tve4a83753cea947578514b493c3325095" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv76f6c050ea664f6bb1e551e997996c49" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <owned-items>
+                <owned-item ref="90fc87e2aebc4a5b86b5ce2f11a4a23b" />
+              </owned-items>
+              <style class="Flat Light Yellow" />
+              <attributes>
+                <attribute id="ae44b692a9740489ba77081becb4ec865856" cid="PROP004" name="names" creation-date="06/25/2022 02:23:21" property-ref="90fc87e2aebc4a5b86b5ce2f11a4a23b" />
+              </attributes>
+              <operations>
+                <operation id="oeaf018e9fe0140b0a76504520631011d856" cid="OP012" name="selectrandom" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv4cd3175b2b0c4657804e661cc41b5acf" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="selectrandom" />
+                    <tagged-value id="tv21b8a2f0bd8343b39868e6135c6c1c34" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tva35ed9b2b6e34e11b9238f6291a908ba" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv543ace1a70e34d3299ccd6efb9938f6e" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="4138" />
+                    <tagged-value id="tv42e0d1c0911b49ae9740b9c913385b04" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="250" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="db3ae622f12c41d1a8a5185cb3ac1703">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>slection of random country
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>       CHECKING:
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>        cout 
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        srand(time(0));
+         randomWord = rand() % noofWords;
+                                                                                                                                                   
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o339db2017424459a8008def1b02f6028856" cid="OP013" name="getWord" creation-date="06/25/2022 02:23:21" type="Cpp.string" type-id="Cpp.string" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv1b63178452d2402e8dd9380639d91611" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="getWord" />
+                    <tagged-value id="tv76dd6372bf174a81b08e26dd643bf459" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv8a9a4d410145498581c49dfaf6c4c37c" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv429f628bd3a7470185454ddd1a31f76b" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="4394" />
+                    <tagged-value id="tve14f4076729343d2a68d79a4bd17ace4" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="112" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="d64744a2e05d4ea2932a1231911545c2">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>(#checks) cout 
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+                                            
+        return names[ randomWord];
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o719e0dde316644a1b5259b93b039a50c856" cid="OP014" name="Country" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <stereotypes>
+                    <stereotype>create</stereotype>
+                  </stereotypes>
+                  <tagged-values>
+                    <tagged-value id="tv4a26c43817c442149d8eafd1774cf2fa" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="Country" />
+                    <tagged-value id="tvea293a5ca2d343a7a52870396402a647" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv179ae205ebe5481db9a35042025e4a26" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvdd4b60f5f2b146bf832218cdcd8c377a" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="4512" />
+                    <tagged-value id="tv115357c024ac42bdb73977a00c558060" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="76" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="005d2610e92c4bc199e91d87a3efb6af">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>destuctor
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                </operation>
+              </operations>
+            </item>
+            <item id="8025f3dcab0c4a29b74afe6f042e22cf" cid="REL001" type="relationship" name="" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" from="578b9135f93944f29616bed31620f56a" to="e07c8a890f194920a4daf154a07d408a" visibility="package">
+              <tagged-values>
+                <tagged-value id="tv15109893af7e4fb7bfc71f472b7a98a0" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="" />
+              </tagged-values>
+              <style class="Flat Light Yellow" />
+              <relation from="578b9135f93944f29616bed31620f56a" to="e07c8a890f194920a4daf154a07d408a" derived="false">
+                <start-role id="umlar-5285bd17-b380-430f-a941-c24cc0867ff8" name="" navigability="" association-type="composition" visibility="private" />
+                <end-role id="umlar-90daba1b-b680-4d0e-b923-cd2305dbf753" name="" navigability="" association-type="association" visibility="private" />
+              </relation>
+            </item>
+            <item id="fc549b4e50d34d658fc1cf32708b4f52" cid="C004" type="class" name="Person" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" visibility="public">
+              <tagged-values>
+                <tagged-value id="tv5675f21096ec4c63b99192f6dd8212ce" name="namespace" type="text" multiple="false" hidden="false" value="" />
+                <tagged-value id="tv4a3e10478f7f41c7a6565727976516f3" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="Person" />
+                <tagged-value id="tv494dffdf309e46f5b68c4fe64afa80f8" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv6c16f2611f3c4ebdb0ecc2a4f718e854" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tvad85649f01ce4ebc91ec32775857890d" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv9e0fc569cc5e4dbda173448dc7dd8028" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="2944" />
+                <tagged-value id="tva0a0e9d7f836452e81a00a2a27855583" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="875" />
+                <tagged-value id="tve942d6172984412a9be1f670b97417c3" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv72947404c91c48c1a92d83c4498628cf" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <owned-items>
+                <owned-item ref="74b7595511764b849888c79ad39d3210" />
+              </owned-items>
+              <style class="Flat Light Yellow" />
+              <attributes>
+                <attribute id="a261e1421282c4a63817d8140be6c3b5c856" cid="PROP003" name="names" creation-date="06/25/2022 02:23:21" property-ref="74b7595511764b849888c79ad39d3210" />
+              </attributes>
+              <operations>
+                <operation id="oc87ee9a5bd0647d7a844b8355764f28d856" cid="OP008" name="selectrandom" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tvf650c7e88e1040c78294712d2ff24571" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="selectrandom" />
+                    <tagged-value id="tv901d0f6e7be0400a8f5c6a08d91f3741" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv1d7796d57fc84c05b463ff7a5d7a98b4" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv774e75ec80544cbc9469b2871012b281" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="3335" />
+                    <tagged-value id="tv4376971ebe3e4bd1b2f3538569ab33a1" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="282" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="4749a20b86a74daf93ec3bf6790d6e19">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> selecting random word deiff of virtual functiom
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>        checking:
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>        cout 
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        srand(time(0));
+        randomWord = rand() % noofWords;
+                                                                                                                                  
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="oe2a3dbb9c2314691aeabd23c7f4ee3ef856" cid="OP009" name="getWord" creation-date="06/25/2022 02:23:21" type="Cpp.string" type-id="Cpp.string" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv1e4879a18fbf4208b29a08b05c78a01b" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="getWord" />
+                    <tagged-value id="tvaeec0150397649dcaefbd883fe313f6f" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv51384c377a634c6085037ab598231443" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvd4543f3f98434858ae2b2f970b480108" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="3623" />
+                    <tagged-value id="tvea9e4ca4966542e1a04fc4fc296198bc" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="65" />
+                  </tagged-values>
+                  <source-codes>
+                    <source-code language="Cpp">
+        return names[randomWord];
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o3a8419bf9809484d90c938093ebc005d856" cid="OP010" name="Person" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <stereotypes>
+                    <stereotype>create</stereotype>
+                  </stereotypes>
+                  <tagged-values>
+                    <tagged-value id="tv63f2fbe86e4347cba6db7bbf3b81538c" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="Person" />
+                    <tagged-value id="tv79922c02939e4948a849a955da7391ee" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv59208d2cfad74bb4a3141a62989155a7" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvce9ffeac4b7b480b90dcecb1efd0c800" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="3710" />
+                    <tagged-value id="tv665431af48e94260a1394e4f94409108" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="105" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="650e5d417da24bb1ab4f478bc82762ca">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>destructor
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> agr word user say karwata to new say memory allocate karwaty phir yeh static ha
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                </operation>
+              </operations>
+            </item>
+            <item id="22a62e6d933d40b39287cc6639c20494" cid="PROP014" type="property" name="r" style-class="" owner="578b9135f93944f29616bed31620f56a" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tv6ddf66b9287c4b6388c6a45d1514996f" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="r" />
+                <tagged-value id="tvc774ccc03beb442599b6a5d4bd9c2576" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv81cd07fcef144d4f915489c31156cf10" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv6aacf469cc1140c0afa965b55d7b9266" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv76d8949ab97041f9917d332dfbe32a81" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="7806" />
+                <tagged-value id="tvb286042e889c482cb13950252dd4f9e8" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="8" />
+                <tagged-value id="tv01649ccf2f4144cb94602832548fd479" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv0d2981a1e728465ab09dea0ee6c484de" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="4586df84bcd14fb18f2cda51af7608f0">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t>these are dashes or guessed letters
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="Rules" type-id="Class:e07c8a890f194920a4daf154a07d408a" />
+              <property />
+            </item>
+            <item id="e87daaab23764ddaa296c4dcb68d87d0" cid="GNR001" type="generalization" name="" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" from="fc549b4e50d34d658fc1cf32708b4f52" to="1c653dcf0231472a814a65cb9a4579ca" visibility="public">
+              <tagged-values>
+                <tagged-value id="tve32e2baecf384a9a89ae1358c195713c" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="" />
+              </tagged-values>
+              <style class="Flat Light Yellow" />
+            </item>
+            <item id="5d1ba0ba4f314bf6b511acc74020d420" cid="PROP009" type="property" name="wins" style-class="" owner="faf48dc3d82448879771ff298ad30a01" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tvaa994e5a39cb48398be164778adc21f9" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="wins" />
+                <tagged-value id="tv43bd42966210481caa58b855b42784bd" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv069782211a134baca81932a1e57f82df" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv12c735c82b3a47fe9b49fbb05fe2b58d" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tvb9aee06c9df64a63aac45bcd05095e96" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="5541" />
+                <tagged-value id="tv6e46ac7b044f41deac8108489ee7bd1c" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="9" />
+                <tagged-value id="tv25bb6b0bcc744ac989ca2039e6bc65ea" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv8f7049bf7ff748ab90437580f00ed432" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="126db03f1cf0428294364c6054f6643e">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t>no of loses
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="int" type-id="Cpp.int" />
+              <property />
+            </item>
+            <item id="bf8374dff08348b08e6d9d766b97b53f" cid="PROP007" type="property" name="roundno" style-class="" owner="faf48dc3d82448879771ff298ad30a01" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tv894db47a0f12496898e648ab6ffb6e56" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="roundno" />
+                <tagged-value id="tv891ea951c6894d989affa322b52b2a1c" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tvb042ac2d579840e592df4d73e76ad713" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv310a537fbbac4877b64ad13aab8a891c" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv47b7b21735d44020ae18db25e9cd0f10" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="5470" />
+                <tagged-value id="tvec9fe739721744feab4c9abb94b21c85" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="12" />
+                <tagged-value id="tv3ab92198d3d148e398c0de9f75fb970d" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tva28f698e811d4a1b805046f03b90390b" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="818c83172770447da6148d74b3228fc6">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t>player name
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="int" type-id="Cpp.int" />
+              <property />
+            </item>
+            <item id="74b7595511764b849888c79ad39d3210" cid="PROP003" type="property" name="names" style-class="" owner="fc549b4e50d34d658fc1cf32708b4f52" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tv11786bbef9a14b9cb921a50da9161c35" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="names" />
+                <tagged-value id="tv64501e5bf3c944b2b24a6549aadc4e43" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv7e7680fff5954d639179020845c7770b" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv5c0d3fc64b4b431dac7dccb605631f7d" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tvb0e1c8b7f2b440a9a0836f4fe4e8b4bb" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="3003" />
+                <tagged-value id="tv92e625b7b3594d74b06b285cd4f4e21e" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="15" />
+                <tagged-value id="tvb3e2e29fecd443baa4b515959f176a59" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv503687713e9d4133802345290f7978ef" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <feature />
+              <structural-feature type="char*" type-id="char*" />
+              <property />
+            </item>
+            <item id="f8bcbe21bb8146fa9cf51b684d5515d6" cid="PROP013" type="property" name="display" style-class="" owner="578b9135f93944f29616bed31620f56a" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tv37d386b238884b1a9a5ed0f2e9992dbc" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="display" />
+                <tagged-value id="tvaacac664b50e45babab086b2da8ffe8c" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv1e281a86ae5446d5aac36f9623ecb89f" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv448d00487bd94a13800e61d5220eb558" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv2f3ecea29cd5478989b48a836df0c0c0" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="7748" />
+                <tagged-value id="tv7e5c966c7e3241248554a263025dd48b" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="15" />
+                <tagged-value id="tv588fbd87ceb9410685715d84a770432f" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tvb7a0b3d24c52451b9cbfb626e6ce13ec" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <documentations>
+                <doc id="ca131397f916472fbf6179afad09cd3a">
+                  <text>
+                    <default>
+                      <style font-name="Verdana" font-size="12">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </default>
+                    <styles>
+                      <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                        <text>
+                          <solid-brush color="#FF000000" />
+                        </text>
+                      </style>
+                    </styles>
+                    <content>
+                      <paragraph>
+                        <style />
+                        <p s="S1">
+                          <t> it is the word that user has to guess
+</t>
+                        </p>
+                      </paragraph>
+                    </content>
+                  </text>
+                </doc>
+              </documentations>
+              <feature />
+              <structural-feature type="string" type-id="Cpp.string" />
+              <property />
+            </item>
+            <item id="9d99aa1a2ac646b8a60e5be875677a3d" cid="PROP001" type="property" name="noofWords" style-class="" owner="1c653dcf0231472a814a65cb9a4579ca" creation-date="06/25/2022 02:23:21" visibility="protected">
+              <tagged-values>
+                <tagged-value id="tvfdb800fb2c0b4fbbb01897c6c744444f" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="noofWords" />
+                <tagged-value id="tv67f19a777e5544b8ab988a0a021f151d" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv925e4ecd17dc462dbcdc6c5b263f29ec" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv5e9b140e55644851a13f16c12bb8f2ab" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tvaad5a036f1cd4ba78a19d15e7be83415" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="2528" />
+                <tagged-value id="tv90dbfce6209f459daf123119ba7aaba0" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="14" />
+                <tagged-value id="tvf851807f1ff44db9bec1f51a59775470" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv1c84a78a7f4b43d484d9b679fbd30d8e" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <feature />
+              <structural-feature type="Cpp.int" type-id="Cpp.int" />
+              <property />
+            </item>
+            <item id="38652d47f7fe4ec99e194be84880e6cc" cid="PROP006" type="property" name="name" style-class="" owner="faf48dc3d82448879771ff298ad30a01" creation-date="06/25/2022 02:23:21" visibility="private">
+              <tagged-values>
+                <tagged-value id="tve3baf9aba7d14a268a16016c8fa0222b" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="name" />
+                <tagged-value id="tv460b9dd0043342bca44ebafa931270c8" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv1741bf709af64f65ae4b83b1ea48145c" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv827d20882bdd4d799887ca47653b3e7a" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv62f91735c7a94af7b85bface558b38a6" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="5439" />
+                <tagged-value id="tv58bbb89e898f4842904482cef6f3cefa" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="12" />
+                <tagged-value id="tv6290e42abc3e45499acad057e5dffd95" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv2a1e6dc2155f403aa2466ad2610a0405" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <feature />
+              <structural-feature type="string" type-id="Cpp.string" />
+              <property />
+            </item>
+            <item id="faf48dc3d82448879771ff298ad30a01" cid="C007" type="class" name="User" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" visibility="public">
+              <tagged-values>
+                <tagged-value id="tvaf21d0200773439a9bece98ce0b57bb9" name="namespace" type="text" multiple="false" hidden="false" value="" />
+                <tagged-value id="tv537a95aee4ed4a42b20e1f89da010e48" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="User" />
+                <tagged-value id="tv79e7fa4cc9c945169c4465a22babc1c7" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tvd7aa6ddc81c54338a25b37c6ee2a256d" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tvfa6a123c1c524308bf71ad0134ae165b" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tvabf0011f699c465b8b135fe1171af1a7" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="5410" />
+                <tagged-value id="tv5b0a8e6d31fb488e8b981bee555fd830" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="1294" />
+                <tagged-value id="tv49845a61eed94c2c926810df2cc9f95a" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tvb43b26106e3e4ef19d19c338c864fa0d" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <owned-items>
+                <owned-item ref="38652d47f7fe4ec99e194be84880e6cc" />
+                <owned-item ref="bf8374dff08348b08e6d9d766b97b53f" />
+                <owned-item ref="dedf2b96d01049aeb46112ad517a480c" />
+                <owned-item ref="5d1ba0ba4f314bf6b511acc74020d420" />
+              </owned-items>
+              <style class="Flat Light Yellow" />
+              <attributes>
+                <attribute id="a52ef933f4b744d5ba09bceb66d58c5f2856" cid="PROP006" name="name" creation-date="06/25/2022 02:23:21" property-ref="38652d47f7fe4ec99e194be84880e6cc" />
+                <attribute id="ac6df25f3ebe14ce78827ada1f22d2908856" cid="PROP007" name="roundno" creation-date="06/25/2022 02:23:21" property-ref="bf8374dff08348b08e6d9d766b97b53f" />
+                <attribute id="a2552a042fdfb488aa35c60de00606d11856" cid="PROP008" name="loses" creation-date="06/25/2022 02:23:21" property-ref="dedf2b96d01049aeb46112ad517a480c" />
+                <attribute id="a86545f76643043108e253aa033efcd66856" cid="PROP009" name="wins" creation-date="06/25/2022 02:23:21" property-ref="5d1ba0ba4f314bf6b511acc74020d420" />
+              </attributes>
+              <operations>
+                <operation id="o86045eb2663443ab8f1debad51276af5856" cid="OP019" name="User" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <stereotypes>
+                    <stereotype>create</stereotype>
+                  </stereotypes>
+                  <tagged-values>
+                    <tagged-value id="tve84dd06452584a14a3fdb1cbe74b897f" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="User" />
+                    <tagged-value id="tv7c9ad93535134ae2a0c653736c79b834" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tvffdfc689e2b848ae815ef8357f3932e1" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv0a42f94957384d2ba06cb7020d8379c6" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="5577" />
+                    <tagged-value id="tv707062be884844dbbf8d351ad7cdcdc7" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="135" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="3834e9a53d1147239f05f81f58419689">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>method
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>initialization
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                </operation>
+                <operation id="o8b288248b9a44246affd1270f28cc8c5856" cid="OP020" name="print" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv8477d448311a4f209d7dd3f35c394c13" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="print" />
+                    <tagged-value id="tv2ad0c714753446ac8d3a62b3afbbee94" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv143b280144f44c37ac7f1d039e9f60a9" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvc20699ff27a8442493a885468ac4d6bb" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="5718" />
+                    <tagged-value id="tvb577cbd44e704021848786750bc3d762" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="549" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="6e2a095e4e9a4f8186f16cc599e8b390">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> for displaying fuction of stats
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>file data
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>clearing screen for user
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        system("CLS");
+        cout&lt;&lt;"***USER STATS***"&lt;&lt;endl;
+        cout &lt;&lt; "User name : " &lt;&lt; name &lt;&lt; endl;
+        cout &lt;&lt; "Round number : " &lt;&lt; roundno &lt;&lt; endl;
+        cout &lt;&lt; "No of Loses : " &lt;&lt; loses &lt;&lt; endl;
+        cout &lt;&lt; "No of Wins : " &lt;&lt; wins &lt;&lt; endl;
+        cout&lt;&lt;" press any key for MENU....."&lt;&lt;endl;
+        cout&lt;&lt;"******"&lt;&lt;endl;
+        NameFileCreator(name,roundno,loses,wins);           
+
+        getch();
+
+        system("CLS");                          
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o4964085a1d704ab39708a1c30b3d7e7d856" cid="OP021" name="setname" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <parameters>
+                    <parameter id="p4d0d265926184794aecf11fbd4ca3d51" name="n" type="string" type-id="Cpp.string" />
+                  </parameters>
+                  <tagged-values>
+                    <tagged-value id="tv8a8005891daf4053b4df6fb99183277a" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="setname" />
+                    <tagged-value id="tv7938ce4d7efe411e9ec6ae4ecce02381" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv61b33ff2a6634920b83e5b6783e98568" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv2db46b00f7a64aaa87ce5e883ea92465" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="6295" />
+                    <tagged-value id="tvf19770b160a949fab043b65ad60c590a" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="57" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="bbad457e8df244c59c79c44b68abbeb6">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>initialization
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        name = n;
+
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o875056caac3146b3bf4021c02474ac97856" cid="OP022" name="updatewins" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tvf20aeb741b074d988f0b83b53fe1960f" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="updatewins" />
+                    <tagged-value id="tv43b4fa327c5046f6b8ba50b703033fdb" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv3d7650c61af341eba6b64a14164ac556" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvdc1fdc4af90b450a867381157b1832b8" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="6358" />
+                    <tagged-value id="tv2b7da76f53ee4daeb84d0250090bfacf" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="105" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="7010b1e2df19492c8fb30d2b7148445c">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> increment no of win on bases of complete guessed words
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        wins++;
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o42b3459dcfa845b1a8836b128e471979856" cid="OP023" name="updateloses" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv5d301c60ffc545a697a2e3f955cfe006" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="updateloses" />
+                    <tagged-value id="tv7afbaae02b2b4c1ab50e0fa264d1abde" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv713eb49f2b2641fdb3bdf1cbeb4641ef" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv431de71a37504671abcadb0e9b6f41bb" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="6469" />
+                    <tagged-value id="tv528b7291b4064ecab9d469fd3beb67b1" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="109" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="0f79d602961b41d7910f5b3550f6ceed">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> increment no of loses on bases of complete guessed words
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        loses++;
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="of7e8285138ed4b89b82237003b9432db856" cid="OP024" name="updateroundno" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv7e165f6ee4b34f46b586697a276fe825" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="updateroundno" />
+                    <tagged-value id="tv36581a61229148ffb846ab47ba7dca55" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv68b4197927ef419ebacc505afbf0e2b9" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv105365a4cc16428db82aafa41e479b24" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="6584" />
+                    <tagged-value id="tvc3ca724a79b44169bb69beac0486dfd1" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="114" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="2bb607b919bb46309d35e19ad8e26190">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> increment no of rounds on bases of complete rounds played
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        roundno++;
+    </source-code>
+                  </source-codes>
+                </operation>
+              </operations>
+            </item>
+            <item id="578b9135f93944f29616bed31620f56a" cid="C008" type="class" name="HangManGame" style-class="Flat Light Yellow" creation-date="06/25/2022 02:23:21" visibility="public">
+              <tagged-values>
+                <tagged-value id="tv36b422d6b24a41d1903ab92aeedcfd1a" name="namespace" type="text" multiple="false" hidden="false" value="" />
+                <tagged-value id="tve547844cea9540689c49d3b613b58a81" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="HangManGame" />
+                <tagged-value id="tv63d6f4c347af447ca0cafcd9c395902a" name="SourceCodeGroup" type="reference" multiple="false" hidden="true" ref="pc6a6ec67d4bf40b9ac1f1920c2d78e2b_351957440" />
+                <tagged-value id="tv13d4d29e82b849968780ba59e780c8ce" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                <tagged-value id="tv07922833eb3b4aecaf2f1c2ed79d96e8" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                <tagged-value id="tv60bc69815b3345bca4ab2e4e64cb872e" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="7560" />
+                <tagged-value id="tv09594c292c014f3c836d78c25f0bda71" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="8111" />
+                <tagged-value id="tvaed082f85fce40e4a1f47773468489b3" name="SourceCodeFileSize" type="text" multiple="false" hidden="true" value="17360" />
+                <tagged-value id="tv2513921d77264133b18c4f5696073f1d" name="SourceCodeFileChangeDate" type="text" multiple="false" hidden="true" value="06/24/2022 18:56:37" />
+              </tagged-values>
+              <owned-items>
+                <owned-item ref="3cc1159fdf69461aa7a5f6fa2de06130" />
+                <owned-item ref="6ad27d17ec2c44ffb15e4f3f11a00a25" />
+                <owned-item ref="2123f7b0cfb449d9add2ea59103e8d78" />
+                <owned-item ref="f8bcbe21bb8146fa9cf51b684d5515d6" />
+                <owned-item ref="22a62e6d933d40b39287cc6639c20494" />
+                <owned-item ref="095582af3d714bd3ae029d3d25830bef" />
+                <owned-item ref="b010bf179f384627b7318e9dd9e64359" />
+                <owned-item ref="efd46478592940de921548e9eddff519" />
+              </owned-items>
+              <style class="Flat Light Yellow" />
+              <attributes>
+                <attribute id="a97d40fddada6443ba44b614a70637689856" cid="PROP010" name="tries" creation-date="06/25/2022 02:23:21" property-ref="3cc1159fdf69461aa7a5f6fa2de06130" />
+                <attribute id="a7184fdd380214516bd85793a0b4dd128856" cid="PROP011" name="displaycounter" creation-date="06/25/2022 02:23:21" property-ref="6ad27d17ec2c44ffb15e4f3f11a00a25" />
+                <attribute id="ac8925c3306f9458f93d8527e2dde8449856" cid="PROP012" name="guess" creation-date="06/25/2022 02:23:21" property-ref="2123f7b0cfb449d9add2ea59103e8d78" />
+                <attribute id="a0fa6b964409a44788261c87f29ff53c2856" cid="PROP013" name="display" creation-date="06/25/2022 02:23:21" property-ref="f8bcbe21bb8146fa9cf51b684d5515d6" />
+                <attribute id="ab67e591ad0844a81bb8b5ff16454b040856" cid="PROP014" name="r" creation-date="06/25/2022 02:23:21" property-ref="22a62e6d933d40b39287cc6639c20494" />
+                <attribute id="a8635e39d29b047fa9820bf7a2f34aa31856" cid="PROP015" name="u" creation-date="06/25/2022 02:23:21" property-ref="095582af3d714bd3ae029d3d25830bef" />
+                <attribute id="ac845bd9895184f0c9018065f35ebd672856" cid="PROP016" name="w" creation-date="06/25/2022 02:23:21" property-ref="b010bf179f384627b7318e9dd9e64359" />
+                <attribute id="a8d5cdb3093d541d1b1e4789a27a7094d856" cid="PROP017" name="mode" creation-date="06/25/2022 02:23:21" property-ref="efd46478592940de921548e9eddff519" />
+              </attributes>
+              <operations>
+                <operation id="o5ad3ac1a88744a98a3d1d0bed79fb2f3856" cid="OP026" name="SimpleHints" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv131656ce9d224a3f96b4beb43b6e2dee" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="SimpleHints" />
+                    <tagged-value id="tv74960c31784b424fa0acaa60d97cf5fa" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tvd49945a90dfb47999668d6809922e9ec" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv68848eb367d444c282a398ed22f1dade" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="7935" />
+                    <tagged-value id="tv4fb06bf76c0c4ee98100ff927a2f9a90" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="26" />
+                  </tagged-values>
+                </operation>
+                <operation id="o77243316da004c1e89f1063f6eed2872856" cid="OP028" name="showRules" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tve3285b8910204965ae0abe3c61e88d14" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="showRules" />
+                    <tagged-value id="tv6391d40133074d91b6239fefa5956f66" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv15438d58e2b24de9842d43f2caeba6d3" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tva35c0916b7104953908e2ae895c162a1" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="8173" />
+                    <tagged-value id="tv3d792ab3a7ee4b55bb5f3c03c6512cb5" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="49" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="dbc8d751b40d49d6876cd7753622eeff">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>calling methods
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        r.show();
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o444136f697f24e7ab03c73552b857443856" cid="OP029" name="showuserstats" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv390b265827fb4de4affbc5a199904e42" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="showuserstats" />
+                    <tagged-value id="tvd64d2085f1754bd8a4bccf5922778cec" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tvb6141cb2bd15447e962d59b2f85fa2a9" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv3e7dec29caa24c41819c8c905200f2b6" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="8228" />
+                    <tagged-value id="tv9c7d07869ccf4727ab77ec662a99d29a" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="54" />
+                  </tagged-values>
+                  <source-codes>
+                    <source-code language="Cpp">
+        u.print();
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o34d6ec90bdba4439a153e1810d41939f856" cid="OP030" name="setusername" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <parameters>
+                    <parameter id="pf550f80f3406440a8c4d0295350c38e2" name="n" type="string" type-id="Cpp.string" />
+                  </parameters>
+                  <tagged-values>
+                    <tagged-value id="tv9400ed5c6660460c84d29ca2d06b496b" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="setusername" />
+                    <tagged-value id="tv45332f9990db4638bf656b26882dd6e6" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv97aba390746b4cc38ce1132a3ad8dd39" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv15b5d7095f8243178f4bf6b3325be480" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="8288" />
+                    <tagged-value id="tv78bed15598bf4e44bcaa385392f37eb1" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="63" />
+                  </tagged-values>
+                  <source-codes>
+                    <source-code language="Cpp">
+        u.setname(n);
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o7f59c972b0ec4f878e34afb193a505b4856" cid="OP031" name="printSelectedWord" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tv02af2365132e45c58163990ccebb0c56" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="printSelectedWord" />
+                    <tagged-value id="tv12773674619f42ac9b433a93a45a2f66" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tvd609896b20ae4dbbaa49ec533a5426d4" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv64ed6addf47d485aa8e142c99b556b47" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="8357" />
+                    <tagged-value id="tv982be3102c1d4934bd1a97b90b76b31c" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="1171" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="4ed045620e8c4dcbbe4dbb962d3a1052">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>mode selection method
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> for hard mode no of tries
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> auto my system for words
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>asking user what to guess
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>polymorphism
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> no of tries for use and getting guess word accessed through pointer
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> cout 
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        int choice;
+        system("CLS");
+                               
+        selectmode();
+        if (mode == 'h')                            
+            choice = rand() % 3;                           
+        else
+        {
+                                       
+            cout &lt;&lt; "What to guess:"&lt;&lt;endl&lt;&lt;"0: PERSON"&lt;&lt;endl&lt;&lt;" 1: COUNTRY"&lt;&lt;endl&lt;&lt;" 2: MUSICAL INSTRUMENTS"&lt;&lt;endl;
+            cout&lt;&lt;"Enter your choice"&lt;&lt;endl;
+            cin &gt;&gt;choice;
+        }
+                      
+        switch (choice)
+        {
+            case 0:
+                w = new Person();
+                 break;
+            case 1:
+                w = new Country();
+                break;
+            case 2 :
+                w = new instruments();
+                break;
+         }
+                                                                               
+         w-&gt;selectrandom();
+         guess = w-&gt;getWord();
+         if (mode == 'e')
+            tries = 8;
+         else if (mode == 'm' || mode == 'h')
+            tries = guess.length()-2;
+                                                
+    </source-code>
+                  </source-codes>
+                </operation>
+                <operation id="oe8076c26535747dead096c5ca92e4892856" cid="OP032" name="selectmode" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tvefbc21ac754b4340b99b50b87ee8e1c4" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="selectmode" />
+                    <tagged-value id="tv92358773e8a346439d070910556e9800" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tve6649fabe2614c03ae06199fa510ea5f" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv70d9325fc30c4b98b437c07074dbbb3d" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="9561" />
+                    <tagged-value id="tvd59e2a60a2c94c1fb86374b3479d2732" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="850" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="22055f1bfec243e2944f1148a3d00434">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>selection game mode
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>asking user what to guess
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>input validation
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>guess.length() - 4;break;
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+        bool verify = false;
+        mode;
+        while (verify!=true)
+        {
+                                       
+            cout &lt;&lt; "Please select game mode"&lt;&lt;endl&lt;&lt;" e: EASY "&lt;&lt;endl&lt;&lt;" m: MEDIUM"&lt;&lt;endl&lt;&lt;" h: HARD"&lt;&lt;endl;
+            cout&lt;&lt;"Your Chioce:";
+            cin &gt;&gt;mode;
+            switch (mode)
+            {
+                                  
+            case 'e':
+            case 'E': tries = 7; verify = true;
+            break;
+
+            case 'm':
+            case 'M': verify = true;
+            break;
+
+            case 'h':
+            case 'H':verify = true;
+            break;                           
+                default:
+                    cout&lt;&lt;endl;
+                    cout&lt;&lt;"NO NOT THE RIGHT BUTTON YOU PRESSED! ...."&lt;&lt;endl;
+            }
+        }
+</source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o556013be69874dfbb785de18f3ca7088856" cid="OP033" name="startguess" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tvbb3652183cb844088289753172d553a1" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="startguess" />
+                    <tagged-value id="tvcf5648c676e84d25ab7adc8e342fe8c9" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv74ef335ecf4f463dbcdfb8530a7d62fc" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv5ab9632188904a27a734f114d3702550" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="10415" />
+                    <tagged-value id="tv6bf133e399c04e30865a36752eccab00" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="3600" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="e4ff65d3988641e6af3b59ab97350655">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>seed genrate diff words
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> boolean
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>symbols for hints or exit
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>  for changing of spaces in alaphabet
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> incrtement in no of round wins loses etc
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>checks if the location of the string is a number or alphabet and then changes it to a -
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>here it is done
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>else if its something like a exclamation point or something like it leave it as it is
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>==true
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>used to keep track of guessed  charaters and word
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> this is used to keep track of the revised hashes to win the game
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>hints or exit the game from user
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>tracking tries and inputs
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>b is the veriable letter of guess word
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>keeping track of dashes and guessed letters
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>hang man hangs
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> if you guess the word or complete all dashes
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>resetword();
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>wins increment
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>tries=7;
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>if you failed to do
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>dashes dont fill up in tries u get
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>loop breaks, game ends
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t> loses increment
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>resetword();
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>reset
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>reset
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+
+        srand(time(0));                         
+        bool spin=true;          
+        char symb;                           
+
+        int displaycounter=0;                                       
+
+        u.updateroundno();                                           
+        for(int i=0; i&lt;(int)guess.length(); i++)
+        {
+            if(isalnum(guess[i]))                                                                                         
+            {
+                display=display+"-";                 
+                displaycounter++;
+            }
+            else
+            {
+                display=display+guess[i];                                                                                       
+            }
+        }
+        cout&lt;&lt;display&lt;&lt;endl;
+        cout&lt;&lt;"You have "&lt;&lt;tries&lt;&lt;" tries left."&lt;&lt;endl;
+    while(spin)        
+    {
+        int tracker=0;                                                   
+        int displaytracker=0;                                                                   
+
+                                          
+        cout&lt;&lt;"Guess the letter here.... or press (!) to leave the game right now.....or press (?) to make a hint(try will be consumed)"&lt;&lt;endl;
+        cin&gt;&gt;symb;
+
+        if(symb=='!')
+        {
+            break;
+        }
+        if(symb=='?')
+        {
+            SimpleHints(w-&gt;getWord());
+            cout&lt;&lt;"try used"&lt;&lt;endl;
+
+        }
+                                   
+                                                
+        for(int b=0; b&lt;(int)guess.size(); b++)
+        {
+            if(guess[b]==symb || toupper(symb)==guess[b] || tolower(symb)==guess[b])
+            {
+                display[b]=toupper(symb);
+                tracker=1;
+            }
+            else if(guess[b]!=symb || guess[b]!=toupper(symb))
+            {
+                tracker=tracker+0;
+            }
+        }
+                                             
+        for(int d=0; d&lt;displaycounter; d++)
+        {
+            if(display[d]=='-' || display[d]==' ')
+            {
+                displaytracker=1;
+            }
+            else if(display[d]!='-')
+            {
+                displaytracker=displaytracker+0;
+            }
+        }
+                        
+
+        if(tracker==0)
+        {
+            tries--;
+            hangmandrawing();
+        }
+                                               
+        if(displaytracker==0 || display==guess)
+        {
+            spin=false;
+            cout&lt;&lt;"Secret Word: "&lt;&lt;guess&lt;&lt;endl;
+            cout&lt;&lt;"CONGRATS YOU WIN!!!"&lt;&lt;endl;
+            cout&lt;&lt;"THAT WAS AWESOME ... Thank you"&lt;&lt;endl;
+                          
+            u.updatewins();                
+            guess="";
+            display="";
+                      
+        }
+        cout&lt;&lt;display&lt;&lt;endl;
+
+                                                           
+        if(tries&gt;0 &amp;&amp; displaytracker!=0 &amp;&amp; display!=guess)
+        {
+            cout&lt;&lt;"You have "&lt;&lt;tries&lt;&lt;" tries left."&lt;&lt;endl;
+        }
+        if(tries==0)
+        {
+            spin=false;                        
+            cout&lt;&lt;"Sorry you lose  :,("&lt;&lt;endl;
+            cout&lt;&lt;endl;
+            cout&lt;&lt;"THE SECRET WORD WAS: "&lt;&lt;guess&lt;&lt;endl;
+            cout&lt;&lt;"Try the game again... Thank you"&lt;&lt;endl;
+            u.updateloses();                  
+                          
+            guess="";       
+            display="";       
+            cout&lt;&lt;endl;
+            cout&lt;&lt;endl;
+        }
+    }
+</source-code>
+                  </source-codes>
+                </operation>
+                <operation id="o79ee7ab8f227449f8c27acd62d81211c856" cid="OP034" name="hangmandrawing" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <tagged-values>
+                    <tagged-value id="tvddbf4b84b6614f47af38cca9e389412d" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="hangmandrawing" />
+                    <tagged-value id="tv45242b5ffcfa42f2a86fdae0f656dbde" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tve82f5c2fc0614ae3b21a001c6b4dc123" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tv712270e239ab4d5b917eeaec1e3a816b" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="14017" />
+                    <tagged-value id="tv2c06a1245b6e41b8ba4f0287c5c1ad83" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="1599" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="93ec9f3e294741b285b33493e388c462">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>hangman draws on bases of tries left for player
+</t>
+                            </p>
+                          </paragraph>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>game ends
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                  <source-codes>
+                    <source-code language="Cpp">
+    if(tries==6 || tries==7)
+    {
+        cout &lt;&lt; " ___"&lt;&lt;endl;
+        cout &lt;&lt; " |        }"&lt;&lt;endl;
+        cout &lt;&lt; " |         " &lt;&lt;endl;
+        cout &lt;&lt; "|___"&lt;&lt;endl;
+    }
+    else if(tries==5)
+    {
+        cout &lt;&lt; " ___"&lt;&lt;endl;
+        cout &lt;&lt; " |        }"&lt;&lt;endl;
+        cout &lt;&lt; " |       \\  " &lt;&lt;endl;
+        cout &lt;&lt; "|___"&lt;&lt;endl;
+    }
+    else if(tries==4)
+    {
+        cout &lt;&lt; " ___"&lt;&lt;endl;
+        cout &lt;&lt; " |         }"&lt;&lt;endl;
+        cout &lt;&lt; " |       \\ 0 " &lt;&lt;endl;
+        cout &lt;&lt; "|___"&lt;&lt;endl;
+    }
+    else if(tries==3)
+    {
+        cout &lt;&lt; " ___"&lt;&lt;endl;
+        cout &lt;&lt; " |         }"&lt;&lt;endl;
+        cout &lt;&lt; " |       \\ 0 /" &lt;&lt;endl;
+        cout &lt;&lt; "|___"&lt;&lt;endl;
+    }
+    else if(tries==2)
+    {
+        cout &lt;&lt; " ___"&lt;&lt;endl;
+        cout &lt;&lt; " |        }"&lt;&lt;endl;
+        cout &lt;&lt; " |      \\ 0 /" &lt;&lt;endl;
+        cout &lt;&lt; " |        |"&lt;&lt;endl;
+        cout &lt;&lt; "|___"&lt;&lt;endl;
+    }
+    else if(tries==1)
+    {
+        cout &lt;&lt; " ___"&lt;&lt;endl;
+        cout &lt;&lt; " |         }"&lt;&lt;endl;
+        cout &lt;&lt; " |       \\ 0 /"&lt;&lt;endl;
+        cout &lt;&lt; " |         | "&lt;&lt;endl;
+        cout &lt;&lt; " |        /  "&lt;&lt;endl;
+        cout &lt;&lt; "|___"&lt;&lt;endl;
+    }
+    else
+    {
+        cout &lt;&lt; " ___"&lt;&lt;endl;
+        cout &lt;&lt; " |         }"&lt;&lt;endl;
+        cout &lt;&lt; " |       \\ 0 /"&lt;&lt;endl;
+        cout &lt;&lt; " |         | "&lt;&lt;endl;
+        cout &lt;&lt; " |        / \\ "&lt;&lt;endl;
+        cout &lt;&lt; "|___"&lt;&lt;endl;
+        cout&lt;&lt;endl;
+        cout&lt;&lt; "MAN IS HANGED"&lt;&lt;endl;           
+    }
+
+</source-code>
+                  </source-codes>
+                </operation>
+                <operation id="oef40934135d340bf9961c3c2e11f5638856" cid="OP035" name="HangManGame" creation-date="06/25/2022 02:23:21" type="" type-id="" visibility="public">
+                  <stereotypes>
+                    <stereotype>create</stereotype>
+                  </stereotypes>
+                  <tagged-values>
+                    <tagged-value id="tvd069749f44cd4c868fc9365d1f1cf329" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="HangManGame" />
+                    <tagged-value id="tvde22abec53424fc0b0d6e1eaaa934ec8" name="SourceCodePath" type="text" multiple="false" hidden="true" value="A:\THE PROJECT\final HANGMAN GAME.cpp" />
+                    <tagged-value id="tv54bfff45715647c98b5841c86643943c" name="SourceCodeLanguage" type="text" multiple="false" hidden="true" value="Cpp" />
+                    <tagged-value id="tvc7cc7ccdd77c4d37a7103c802ce19c1c" name="SourceCodePosition" type="text" multiple="false" hidden="true" value="15622" />
+                    <tagged-value id="tv568b2e9d860644318a75a058781e9f98" name="SourceCodeLength" type="text" multiple="false" hidden="true" value="45" />
+                  </tagged-values>
+                  <documentations>
+                    <doc id="2502af1d411c43878bbfae313804405a">
+                      <text>
+                        <default>
+                          <style font-name="Verdana" font-size="12">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </default>
+                        <styles>
+                          <style name="S1" font-name="Microsoft Sans Serif" font-size="7.8">
+                            <text>
+                              <solid-brush color="#FF000000" />
+                            </text>
+                          </style>
+                        </styles>
+                        <content>
+                          <paragraph>
+                            <style />
+                            <p s="S1">
+                              <t>destuctor
+</t>
+                            </p>
+                          </paragraph>
+                        </content>
+                      </text>
+                    </doc>
+                  </documentations>
+                </operation>
+              </operations>
+            </item>
+          </abstract-items>
+          <sub-models />
+          <diagram type="uml-class" id="pa0e77e099c2648239cfa122fe749cc3e_362819626" name="" order-index="1" uid="" show-id="false" show-name="true" show-parent-name="false" name-style="local-auto-parents" show-stereotypes="true" show-tagged-values="false" show-template-parameters="true" show-fields="true" show-field-tags="true" show-empty-compartments="true" show-special-indicators="false" show-rules="true" show-attributes="true" show-attribute-visibility="true" show-operations="true" show-operation-parameters="true" show-operation-visibility="true" show-visibility-sign="true" show-nullability="true" show-sequence-number="false" show-extension-points="false" show-relationship-texts="true" show-data="true" show-description="false" show-field-description="false" auto-routed-paths="false" default-line-style="default" namespace="" view-location="-349,-56" zoom="0.8">
+            <style>
+              <background-color index="1" color="#FFFFFFFF" />
+              <background-color index="2" color="#FFFFFFFF" />
+              <background-type type="vertical-linear" />
+            </style>
+            <meta>
+              <authors>
+                <author> </author>
+              </authors>
+              <description />
+              <creation-date>06/25/2022 02:23:21</creation-date>
+              <change-date>06/25/2022 02:23:21</change-date>
+              <revision-count>0</revision-count>
+              <version />
+            </meta>
+            <tagged-values>
+              <tagged-value id="tv2dcfe0a3f074464aacdb4a15158d4e15" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="" />
+            </tagged-values>
+            <abstract-items />
+            <layer id="147d684480ef4a14a3a28ac16fd86a81" name="Default" visible="true" enabled="true" locked="false">
+              <item id="faf48dc3d82448879771ff298ad30a01" iid="0d378732460749bebc1992a21cf7397c" creation-date="06/25/2022 02:23:21" order-index="0" type="entity">
+                <layout ax="526" ay="226.5" awidth="164" aheight="231" x="526" y="226.5" width="164" height="231" />
+                <classifier />
+                <class />
+              </item>
+              <item id="1c653dcf0231472a814a65cb9a4579ca" iid="2d321e3b97fb4b97bea2f7df3525bca7" creation-date="06/25/2022 02:23:21" order-index="1" type="entity">
+                <layout ax="176" ay="0" awidth="154" aheight="136" x="176" y="0" width="154" height="136" />
+                <classifier />
+                <class />
+              </item>
+              <item id="bdda5c1aa76648c7aadc5a5ed0c8f989" iid="b9730aa9b0b4499cacb51386e47beb36" creation-date="06/25/2022 02:23:21" order-index="2" type="relation">
+                <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="perpendicular" lock-to-fields="false" auto-path="" x1="790" y1="343" x2="690" y2="342" start-border-pos="0.8745" end-border-pos="0.3745" name-position="0,20">
+                  <points>
+                    <point x="790" y="343" />
+                    <point x="740" y="342" />
+                    <point x="740" y="342" />
+                    <point x="690" y="342" />
+                  </points>
+                </layout>
+                <relation from="578b9135f93944f29616bed31620f56a" from-iid="f656de145a95400cb9dc080bd33778d6" to="faf48dc3d82448879771ff298ad30a01" to-iid="0d378732460749bebc1992a21cf7397c" />
+              </item>
+              <item id="d9b5f9c7c52e4d38a2fa5c8e4f632c5b" iid="48ca3653b3a54e2f9bfbd972fb9a26c8" creation-date="06/25/2022 02:23:21" order-index="3" type="entity">
+                <layout ax="174" ay="236" awidth="158" aheight="117" x="174" y="236" width="158" height="117" />
+                <classifier />
+                <class />
+              </item>
+              <item id="874ab6962f264df69966bd3bb905a8f9" iid="0ba0fb3b82c841e4a84bebebcdb6b4c3" creation-date="06/25/2022 02:23:21" order-index="4" type="entity">
+                <layout ax="0" ay="373" awidth="343" aheight="152" x="0" y="373" width="343" height="152" />
+                <classifier />
+                <class />
+              </item>
+              <item id="578b9135f93944f29616bed31620f56a" iid="f656de145a95400cb9dc080bd33778d6" creation-date="06/25/2022 02:23:21" order-index="5" type="entity">
+                <layout ax="790" ay="160" awidth="189" aheight="364" x="790" y="160" width="189" height="364" />
+                <classifier />
+                <class />
+              </item>
+              <item id="e07c8a890f194920a4daf154a07d408a" iid="11f57d7c99de4e05a731ef36bd71709b" creation-date="06/25/2022 02:23:21" order-index="6" type="entity">
+                <layout ax="851.5" ay="0" awidth="66" aheight="60" x="851.5" y="0" width="66" height="60" />
+                <classifier />
+                <class />
+              </item>
+              <item id="6c67b6b198cf4e0ab4b9217500121aca" iid="4a73f90992514692b83fb8d6c664100e" creation-date="06/25/2022 02:23:21" order-index="7" type="entity">
+                <layout ax="0" ay="236" awidth="154" aheight="117" x="0" y="236" width="154" height="117" />
+                <classifier />
+                <class />
+              </item>
+              <item id="df8f0b796ddb48d3aa988da4049593ca" iid="6a08f338809a4ef4acc652d3e9dc0626" creation-date="06/25/2022 02:23:21" order-index="8" type="relation">
+                <layout line-style="perpendicular" lock-to-fields="false" auto-path="" x1="77" y1="236" x2="253" y2="136" start-border-pos="0.1245" end-border-pos="0.6245" name-position="0,20">
+                  <points>
+                    <point x="77" y="236" />
+                    <point x="77" y="186" />
+                    <point x="253" y="186" />
+                    <point x="253" y="136" />
+                  </points>
+                </layout>
+                <relation from="6c67b6b198cf4e0ab4b9217500121aca" from-iid="4a73f90992514692b83fb8d6c664100e" to="1c653dcf0231472a814a65cb9a4579ca" to-iid="2d321e3b97fb4b97bea2f7df3525bca7" />
+              </item>
+              <item id="fc549b4e50d34d658fc1cf32708b4f52" iid="55b4aca8b4af46b386a08487654cc131" creation-date="06/25/2022 02:23:21" order-index="9" type="entity">
+                <layout ax="352" ay="236" awidth="154" aheight="117" x="352" y="236" width="154" height="117" />
+                <classifier />
+                <class />
+              </item>
+              <item id="8025f3dcab0c4a29b74afe6f042e22cf" iid="6f3b0ff172fa49ea9250e77de300c64f" creation-date="06/25/2022 02:23:21" order-index="10" type="relation">
+                <layout start-role-position="25,15" end-role-position="25,-15" start-multiplicity-position="25,-15" end-multiplicity-position="25,15" line-style="perpendicular" lock-to-fields="false" auto-path="" x1="884" y1="160" x2="884" y2="60" start-border-pos="0.12384126984127" end-border-pos="0.626386363636364" name-position="0,20">
+                  <points>
+                    <point x="884" y="160" />
+                    <point x="884" y="110" />
+                    <point x="884" y="110" />
+                    <point x="884" y="60" />
+                  </points>
+                </layout>
+                <relation from="578b9135f93944f29616bed31620f56a" from-iid="f656de145a95400cb9dc080bd33778d6" to="e07c8a890f194920a4daf154a07d408a" to-iid="11f57d7c99de4e05a731ef36bd71709b" />
+              </item>
+              <item id="8c56a6e44ef244c89ceb8b1ad423e8ba" iid="860250540856438d8e7a418d8e5a78ef" creation-date="06/25/2022 02:23:21" order-index="11" type="relation">
+                <layout line-style="perpendicular" lock-to-fields="false" auto-path="" x1="253" y1="236" x2="253" y2="136" start-border-pos="0.1245" end-border-pos="0.6245" name-position="0,20">
+                  <points>
+                    <point x="253" y="236" />
+                    <point x="253" y="186" />
+                    <point x="253" y="186" />
+                    <point x="253" y="136" />
+                  </points>
+                </layout>
+                <relation from="d9b5f9c7c52e4d38a2fa5c8e4f632c5b" from-iid="48ca3653b3a54e2f9bfbd972fb9a26c8" to="1c653dcf0231472a814a65cb9a4579ca" to-iid="2d321e3b97fb4b97bea2f7df3525bca7" />
+              </item>
+              <item id="e87daaab23764ddaa296c4dcb68d87d0" iid="fa5de9eecb9f44fa8d79959a1afe42f1" creation-date="06/25/2022 02:23:21" order-index="12" type="relation">
+                <layout line-style="perpendicular" lock-to-fields="false" auto-path="" x1="429" y1="236" x2="253" y2="136" start-border-pos="0.1245" end-border-pos="0.6245" name-position="0,20">
+                  <points>
+                    <point x="429" y="236" />
+                    <point x="429" y="186" />
+                    <point x="253" y="186" />
+                    <point x="253" y="136" />
+                  </points>
+                </layout>
+                <relation from="fc549b4e50d34d658fc1cf32708b4f52" from-iid="55b4aca8b4af46b386a08487654cc131" to="1c653dcf0231472a814a65cb9a4579ca" to-iid="2d321e3b97fb4b97bea2f7df3525bca7" />
+              </item>
+            </layer>
+          </diagram>
+        </model>
+      </sub-models>
+      <diagram type="uml-package" id="pb31eac02142141e281615fb33f652335_621535729" name="Packages" order-index="1" uid="" show-id="false" show-name="true" show-parent-name="false" name-style="local-auto-parents" show-stereotypes="true" show-tagged-values="false" show-template-parameters="true" show-fields="true" show-field-tags="true" show-empty-compartments="true" show-special-indicators="false" show-rules="true" show-attributes="true" show-attribute-visibility="true" show-operations="true" show-operation-parameters="true" show-operation-visibility="true" show-visibility-sign="true" show-nullability="true" show-sequence-number="false" show-extension-points="false" show-relationship-texts="true" show-data="true" show-description="false" show-field-description="false" auto-routed-paths="false" default-line-style="default" namespace="">
+        <style>
+          <background-color index="1" color="#FFFFFFFF" />
+          <background-color index="2" color="#FFFFFFFF" />
+          <background-type type="vertical-linear" />
+        </style>
+        <meta>
+          <authors>
+            <author> </author>
+          </authors>
+          <description />
+          <creation-date>06/25/2022 02:23:21</creation-date>
+          <change-date>06/25/2022 02:23:21</change-date>
+          <revision-count>0</revision-count>
+          <version />
+        </meta>
+        <tagged-values>
+          <tagged-value id="tvdd4c132f0f6e4fae93e7e7945793b8c8" name="ReverseEngineered" type="text" multiple="false" hidden="true" value="" />
+        </tagged-values>
+        <abstract-items />
+        <layer id="f3761c3962a44d22a5305c5255363516" name="Default" visible="true" enabled="true" locked="false">
+          <item id="9df419cdc8f3441bb12b5436a921aa93" iid="c2746ac288fb4a0482ac16b820462842" creation-date="06/25/2022 02:23:21" order-index="0" type="entity">
+            <layout ax="0" ay="0" awidth="84" aheight="56" x="0" y="0" width="84" height="56" expanded="0,0,84,56" collapsed="0,0,0,0" />
+            <package name-in-body="false" />
+          </item>
+        </layer>
+      </diagram>
+    </model>
+  </models>
+</sim-project>
